@@ -1,43 +1,43 @@
 {
-  "tag_name": "v0.13.1",
-  "name": "Outlaw Tools v0.13.1",
-  "body": "# Outlaw Tools v0.13.1\n\nPublic downloads for Outlaw Tools by Orbital Outlaws. Mining Scanner is the first complete module in the wider companion app.\n\nProduct home: https://www.orbitaloutlaws.tv/\n\nSource repository: private (PattrnData/Outlaw-Tools)\n\n# Outlaw Tools v0.13.1\n\n## Star Citizen 4.10.3 reference data\n\n- Refresh ships, FPS equipment, crafting products, Blueprints, missions and mining references from current 4.10.3 LIVE extraction inputs. Provider-declared family or unknown versions remain explicit.\n- Prevent an older Blueprint/mission runtime cache from masking a newer downloaded reference pair. Valid newer caches and offline fallback remain supported; player records are retained.\n- Complete automatic data publication for Blueprint, mission and mining updates alongside ships, equipment and crafting. Compatible data updates continue to activate on the next launch.\n\n## Downloads\n\n- Windows installer and Linux x86_64 archive, with SHA-256 checksums. Microsoft Store delivery follows certification. Android remains a separate release.\n",
-  "published_at": "2026-11-13T21:15:09Z",
-  "html_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/tag/v0.13.1",
+  "tag_name": "v0.13.2",
+  "name": "Outlaw Tools v0.13.2",
+  "body": "# Outlaw Tools v0.13.2\n\nPublic downloads for Outlaw Tools by Orbital Outlaws. Mining Scanner is the first complete module in the wider companion app.\n\nProduct home: https://www.orbitaloutlaws.tv/\n\nSource repository: private (PattrnData/Outlaw-Tools)\n\n# Outlaw Tools v0.13.2\n\n## Loadout fixes\n\n- Reopen saved ship plans with their custom components after a catalog update when the components still match the current fitting rules. If a saved plan cannot open, the editor explains why.\n- Show compatible backpacks on supported armour torsos and compatible muzzle attachments on weapons such as the CQ7.\n- Show compatible Pyro RYT Multi-Tool modules when the tool is carried in a utility slot.\n\n## Downloads\n\n- Windows installer and Linux x86_64 archive with SHA-256 checksums. Microsoft Store delivery follows certification.\n",
+  "published_at": "2026-12-28T19:28:07Z",
+  "html_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/tag/v0.13.2",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "OutlawTools-Setup-0.13.1.exe",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-Setup-0.13.1.exe"
+      "name": "OutlawTools-Setup-0.13.2.exe",
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-Setup-0.13.2.exe"
     },
     {
-      "name": "OutlawTools-Setup-0.13.1.exe.sha256",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-Setup-0.13.1.exe.sha256"
+      "name": "OutlawTools-Setup-0.13.2.exe.sha256",
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-Setup-0.13.2.exe.sha256"
     },
     {
-      "name": "OutlawTools-linux-x86_64-0.13.1.tar.gz",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-linux-x86_64-0.13.1.tar.gz"
+      "name": "OutlawTools-linux-x86_64-0.13.2.tar.gz",
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-linux-x86_64-0.13.2.tar.gz"
     },
     {
-      "name": "OutlawTools-linux-x86_64-0.13.1.tar.gz.sha256",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-linux-x86_64-0.13.1.tar.gz.sha256"
+      "name": "OutlawTools-linux-x86_64-0.13.2.tar.gz.sha256",
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-linux-x86_64-0.13.2.tar.gz.sha256"
     },
     {
       "name": "OutlawTools-Setup.exe",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-Setup.exe"
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-Setup.exe"
     },
     {
       "name": "OutlawTools-Setup.exe.sha256",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-Setup.exe.sha256"
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-Setup.exe.sha256"
     },
     {
       "name": "OutlawTools-linux-x86_64.tar.gz",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-linux-x86_64.tar.gz"
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-linux-x86_64.tar.gz"
     },
     {
       "name": "OutlawTools-linux-x86_64.tar.gz.sha256",
-      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.1/OutlawTools-linux-x86_64.tar.gz.sha256"
+      "browser_download_url": "https://github.com/PattrnData/Outlaw-Tools-Releases/releases/download/v0.13.2/OutlawTools-linux-x86_64.tar.gz.sha256"
     }
   ]
 }
